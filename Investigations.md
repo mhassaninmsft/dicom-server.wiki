@@ -7,4 +7,5 @@ Welcome to the dicom-server wiki!
 services.AddTransient<IQueryParser<QueryExpression, QueryParameters>, QueryParser>();
 services.AddTransient<IQueryParser<BaseQueryExpression, BaseQueryParameters>, WorkitemQueryParser>();
 ```
+3. SQL Server Dependency injection site `dicom-server\src\Microsoft.Health.Dicom.SqlServer\Registration\DicomSqlServerRegistrationExtensions.cs` 
 
